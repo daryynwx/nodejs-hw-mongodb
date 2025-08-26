@@ -7,7 +7,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "lint": "eslint src/**/*.js",
-    "start": "node ./src/index.js",
+    "start": "node /src/index.js",
     "dev": "nodemon src/index.js"
   },
   "keywords": [],
@@ -29,6 +29,6 @@
     "mongodb": "^6.15.0",
     "mongoose": "^8.12.2",
     "pino": "^9.6.0",
-    "pino-http": "^10.4.0"
+    "pino-http": "^10.5.0"
   }
 }
