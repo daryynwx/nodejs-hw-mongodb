@@ -1,24 +1,15 @@
-// eslint.config.js
-import { defineConfig } from "eslint/config";
-import globals from "globals";
-import js from "@eslint/js";
+import globals from 'globals';
+import pluginJs from '@eslint/js';
 
-export default defineConfig([
+export default [
+    pluginJs.configs.recommended,
     {
-        files: ["**/*.{js,mjs,cjs}"],
-        languageOptions: {
-            globals: {
-                ...globals.browser,
-                ...globals.node,
-            },
-            sourceType: "module",
-        },
-        plugins: {
-            js,
-        },
+        files: ['src/**/*.js'],
+        languageOptions: { globals: globals.node },
         rules: {
-            // здесь можно добавить свои правила
+            semi: 'error',
+            'no-unused-vars': ['error', { args: 'none' }],
+            'no-undef': 'error',
         },
-        extends: [js.configs.recommended],
     },
-]);
+];
